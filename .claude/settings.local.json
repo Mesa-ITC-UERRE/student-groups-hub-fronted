@@ -1,7 +1,11 @@
 {
   "permissions": {
     "allow": [
-      "Bash(vercel --version)"
+      "Bash(vercel --version)",
+      "Bash(npx next:*)",
+      "mcp__plugin_playwright_playwright__browser_navigate",
+      "Bash(npx playwright:*)",
+      "mcp__chrome-devtools__list_pages"
     ]
   }
 }
